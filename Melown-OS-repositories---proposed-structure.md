@@ -41,7 +41,7 @@ etc
 # Build system
 
 - [x] [buildsys-common](https://github.com/Melown/buildsys-common)
-- [x] [buildsys-cmake]((https://github.com/Melown/buildsys-cmake)
+- [x] [buildsys-cmake](https://github.com/Melown/buildsys-cmake)
 
 # 3rd party code forks
 
