@@ -2,48 +2,48 @@
 
 ## Frontend
 
-* vts-browser-js
-* vts-browser-cpp
-* (vts-browser-ios)
+- [ ] vts-browser-js
+- [ ] vts-browser-cpp
+- [ ] (vts-browser-ios)
 
 etc
 
 ## Backend
 
-* vts-mapproxy
-* vts-tools
-* vts-vtsd
-* vts-registry
+- [ ] vts-mapproxy
+- [ ] vts-tools
+- [ ] vts-vtsd
+- [ ] vts-registry
 
 # Documentation (pinned?)
 
-* true3d-format-spec
-* vts-architecture
+- [x] true3d-format-spec
+- [ ] vts-architecture
 
 # Native libraries
 
-* vts-libs
-* libjsoncpp
-* libdbglog
-* gdal-drivers
-* libgeo
-* libgeometry
-* libhttp
-* libimgproc
-* libmath
-* libpydbglog
-* libpysupport
-* libroarchive
-* libservice
-* libutility
-* libvef
+- [ ] vts-libs
+- [x] [libjsoncpp](https://github.com/Melown/libjsoncpp)
+- [x] [libdbglog](https://github.com/Melown/libdbglog)
+- [x] [gdal-drivers](https://github.com/Melown/gdal-drivers)
+- [x] [libgeo](https://github.com/Melown/libgeo)
+- [x] [libgeometry](https://github.com/Melown/libgeometry)
+- [x] [libhttp](https://github.com/Melown/libhttp)
+- [x] [libimgproc](https://github.com/Melown/libimgproc)
+- [x] [libmath](https://github.com/Melown/libmath)
+- [ ] libpydbglog
+- [ ] libpysupport
+- [x] [libroarchive](https://github.com/Melown/libroarchive)
+- [x] [libservice](https://github.com/Melown/libservice)
+- [x] [libutility](https://github.com/Melown/libutility)
+- [x] [libvef](https://github.com/Melown/libvef)
 
 # Build system
 
-* buildsys-common
-* buildsys-cmake
+- [x] [buildsys-common](https://github.com/Melown/buildsys-common)
+- [x] [buildsys-cmake]((https://github.com/Melown/buildsys-cmake)
 
 # 3rd party code forks
 
-* half
-* proj4js
+- [x] [half](https://github.com/Melown/half)
+- [ ] proj4js
