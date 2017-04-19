@@ -17,7 +17,7 @@ etc
 
 # Documentation (pinned?)
 
-- [x] true3d-format-spec
+- [x] [true3d-format-spec](https://github.com/Melown/true3d-format-spec)
 - [ ] vts-architecture
 
 # Native libraries
