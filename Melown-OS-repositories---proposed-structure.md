@@ -10,7 +10,7 @@ etc
 
 ## Backend
 
-- [ ] vts-mapproxy
+- [x] [vts-mapproxy](https://github.com/Melown/vts-mapproxy)
 - [ ] vts-tools
 - [ ] vts-vtsd
 - [ ] vts-registry
@@ -22,7 +22,7 @@ etc
 
 # Native libraries
 
-- [ ] vts-libs
+- [x] [vts-libs](https://github.com/Melown/vts-libs)
 - [x] [libjsoncpp](https://github.com/Melown/libjsoncpp)
 - [x] [libdbglog](https://github.com/Melown/libdbglog)
 - [x] [gdal-drivers](https://github.com/Melown/gdal-drivers)
@@ -31,8 +31,8 @@ etc
 - [x] [libhttp](https://github.com/Melown/libhttp)
 - [x] [libimgproc](https://github.com/Melown/libimgproc)
 - [x] [libmath](https://github.com/Melown/libmath)
-- [ ] libpydbglog
-- [ ] libpysupport
+- [x] [libpydbglog](https://github.com/Melown/libpydbglog)
+- [x] [libpysupport](https://github.com/Melown/libpysupport)
 - [x] [libroarchive](https://github.com/Melown/libroarchive)
 - [x] [libservice](https://github.com/Melown/libservice)
 - [x] [libutility](https://github.com/Melown/libutility)
