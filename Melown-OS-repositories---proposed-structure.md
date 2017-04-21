@@ -12,7 +12,7 @@ etc
 
 - [x] [vts-mapproxy](https://github.com/Melown/vts-mapproxy)
 - [ ] vts-tools
-- [ ] vts-vtsd
+- [x] [vts-vtsd](https://github.com/Melown/vts-vtsd)
 - [ ] vts-registry
 
 # Documentation (pinned?)
