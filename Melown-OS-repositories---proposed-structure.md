@@ -2,7 +2,7 @@
 
 ## Frontend
 
-- [ ] vts-browser-js
+- [x] [vts-browser-js](https://github.com/melown/vts-browser-js)
 - [ ] vts-browser-cpp
 - [ ] (vts-browser-ios)
 
