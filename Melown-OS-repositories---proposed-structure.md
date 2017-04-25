@@ -46,4 +46,4 @@ etc
 # 3rd party code forks
 
 - [x] [half](https://github.com/Melown/half)
-- [ ] proj4js
+- [x] [proj4js](https://github.com/Melown/proj4js/)
