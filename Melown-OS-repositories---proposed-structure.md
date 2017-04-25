@@ -11,9 +11,9 @@ etc
 ## Backend
 
 - [x] [vts-mapproxy](https://github.com/Melown/vts-mapproxy)
-- [ ] vts-tools
+- [x] [vts-tools](https://github.com/Melown/vts-tools)
 - [x] [vts-vtsd](https://github.com/Melown/vts-vtsd)
-- [ ] vts-registry
+- [x] [vts-registry](https://github.com/Melown/vts-registry)
 
 # Documentation (pinned?)
 
