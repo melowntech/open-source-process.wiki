@@ -19,6 +19,7 @@ etc
 
 - [x] [true3d-format-spec](https://github.com/Melown/true3d-format-spec)
 - [ ] vts-architecture
+- [x] [workshop](https://github.com/Melown/workshop) NOTE - it may happen, that this will be renamed to somethign more generic
 
 # Native libraries
 
